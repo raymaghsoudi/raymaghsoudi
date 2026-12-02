@@ -1,36 +1,49 @@
-# Hi there! 👋 I'm Reyhaneh Maghsoudi
+# 👋 Hi, I'm Reyhaneh Maghsoudi
 
-### Computer Engineering Student | Aspiring Software Developer
+🎓 **Computer Engineering Student | Aspiring Software Developer**
 
-I'm a Computer Engineering student passionate about programming, problem-solving, and exploring new technologies.
+## 🚀 About Me
+- 🧠 Interested in Artificial Intelligence, Machine Learning & Deep Learning.
+- 🐍 Python is my primary programming language.
+- 💻 Experienced with Java and C# through academic projects.
+- 🔍 Passionate about problem-solving and learning new technologies.
 
-I enjoy building practical projects, learning new tools, and continuously improving my software development skills.
+## 🛠 Tech Stack
 
-### 💻 Technical Skills
+| Language | Focus |
+|---|---|
+| 🐍 Python | Programming, Web Scraping, AI/ML |
+| ☕ Java | Object-Oriented Programming |
+| 💜 C# | Programming Fundamentals |
+| 🗄️ SQL | Database Management |
 
-- **Languages:** Python, Java, C#
-- **Database:** SQL, SQL Server
-- **Other Skills:** Web Scraping, Object-Oriented Programming
-- **Languages:** Persian (Native), English (Good)
+## 📂 Featured Projects
 
-### 🚀 Currently Working On
+**🚕 Taxi Management System**
+- Java-based console application.
+- Simulates a ride-hailing system with drivers, passengers, locations, and fare calculations.
 
-- Improving my Python programming skills.
-- Developing projects using Object-Oriented Programming.
-- Exploring software development and Artificial Intelligence.
-- Building practical projects to strengthen my technical experience.
+**🌐 Web Scraping Project**
+- A Python project focused on extracting data from websites.
 
-### 🎯 Interests
+**📒 Phonebook Application**
+- A Python-based contact management application.
+- Features a graphical user interface (GUI) built with Tkinter.
 
-- Artificial Intelligence & Machine Learning
-- Software Development
-- Problem Solving
-- Technology & Innovation
+**📅 Planner Application**
+- A Python-based personal planner application.
+- Built with Tkinter for the graphical user interface (GUI).
+- Integrated with a database for storing and managing tasks.
+- Designed to help users organize and track their daily activities.
 
-### 📫 Let's Connect!
+## 🎯 Currently Learning
+- Advanced Python
+- Object-Oriented Programming
+- Machine Learning & Artificial Intelligence
 
-- [LinkedIn](https://www.linkedin.com/in/reyhaneh-maghsoudi-9417bb44a/?utm_source=chatgpt.com)
-- [GitHub](github.com/raymaghsoudi)
+## 📫 Connect With Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/reyhaneh-maghsoudi-9417bb44a/)
+- 🐙 [GitHub](https://github.com/raymaghsoudi)
 
 ---
 
