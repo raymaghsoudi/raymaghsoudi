@@ -37,8 +37,7 @@
 - Designed to help users organize and track their daily activities.
 
 ## 🎯 Currently Learning
-- Advanced Python
-- Object-Oriented Programming
+
 - Machine Learning & Artificial Intelligence
 
 ## 📫 Connect With Me
